@@ -1,1 +1,1 @@
-Line 1 edited on MASTER
+Line 1 resolved: combined MAIN and FEATURE-A
