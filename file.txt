@@ -1,1 +1,1 @@
-Features: greeting and login
+Features: greeting, login and help
